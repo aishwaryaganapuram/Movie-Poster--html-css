@@ -1,0 +1,1 @@
+A responsive movie poster webpage created with HTML and CSS. The design includes a movie title, poster image, description, rating, release details, and a stylish layout with modern colors, typography, and visual effects.
